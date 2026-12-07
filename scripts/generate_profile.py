@@ -400,11 +400,11 @@ def render_hero(theme: dict[str, Any], fonts: FontManager, gh: dict[str, Any]) -
 
   <text x="38" y="96" class="serif" font-size="40" font-weight="700" fill="{t['ink']}">Divyanshu Singh</text>
 
-  <text x="38" y="136" class="sans" font-size="15.5" font-weight="400" fill="{t['muted']}">
-    I engineer systems that must be <tspan class="serif" font-style="italic" font-weight="500" fill="{t['highlight']}">secure and fast</tspan> at the same time:
+  <text x="38" y="136" class="sans" font-size="14.5" font-weight="400" fill="{t['muted']}">
+    I engineer systems that must be <tspan class="serif" font-style="italic" font-weight="500" fill="{t['highlight']}">secure and fast</tspan> at once:
   </text>
-  <text x="38" y="160" class="sans" font-size="15.5" font-weight="400" fill="{t['muted']}">
-    post-quantum vehicular protocols, CPU retrieval, and high-throughput Python.
+  <text x="38" y="160" class="sans" font-size="14.5" font-weight="400" fill="{t['muted']}">
+    post-quantum V2X protocols, CPU search, and async Python.
   </text>
 
   {pills_svg}
@@ -713,6 +713,19 @@ def render_activity(
     )
     return wrap_svg(840, 238, theme, fonts, corpus, body)
 
+def render_nav_pill(theme: dict[str, Any], fonts: FontManager, label: str) -> str:
+    t = theme_tokens(theme)
+    font_css = fonts.build_css(f"{label} ↗")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="196" height="38" viewBox="0 0 196 38" role="img">
+        <style>
+        {font_css}
+        .mono {{ font-family: 'DM Mono', ui-monospace, SFMono-Regular, monospace; }}
+        </style>
+        <rect x="1" y="1" width="194" height="36" rx="12" fill="{t['chip']}" stroke="{t['line']}" stroke-width="1.2"/>
+        <circle cx="20" cy="19" r="3.5" fill="{t['accent']}"/>
+        <text x="34" y="23" class="mono" font-size="12" font-weight="500" fill="{t['ink']}">{esc(label)}</text>
+        <text x="178" y="23" text-anchor="end" class="mono" font-size="12" font-weight="500" fill="{t['highlight']}">↗</text>
+    </svg>"""
 
 def main() -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -744,6 +757,10 @@ def main() -> None:
             ),
             f"stack-{suffix}.svg": render_stack(theme, fonts),
             f"activity-{suffix}.svg": render_activity(theme, fonts, gh, pair_label),
+            f"pill-linkedin-{suffix}.svg": render_nav_pill(theme, fonts, "LinkedIn"),
+            f"pill-email-{suffix}.svg": render_nav_pill(theme, fonts, "Email"),
+            f"pill-docs-{suffix}.svg": render_nav_pill(theme, fonts, "Machyon Docs"),
+            f"pill-opa-{suffix}.svg": render_nav_pill(theme, fonts, "Meet Opa"),
         }
         for filename, svg in cards.items():
             (OUTPUT_DIR / filename).write_text(svg, encoding="utf-8")
