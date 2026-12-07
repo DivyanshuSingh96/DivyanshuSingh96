@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/hero-dark.svg">
-  <img alt="Divyanshu Singh, Research Engineer working where post-quantum security meets real-time performance." src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/hero-light.svg" width="100%">
+  <img alt="Divyanshu Singh, Research Engineer working where security meets real-time performance." src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/hero-light.svg" width="100%">
 </picture>
 
 <p align="center">
@@ -12,7 +12,6 @@
 <a href="https://github.com/DivyanshuSingh96/machyon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/machyon-dark.svg?v=2"><img alt="Machyon: async Python image downloader built for 263,859 images with zero drops. pip install machyon" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/machyon-light.svg?v=4" width="100%"></picture></a>
 
 <p align="center">
-  <a href="https://linkedin.com/in/divyanshu-singh-pythonista"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/card-pqv2x-dark.svg"><img alt="Post-Quantum V2X: real-time vehicular cryptographic protocol for connected transport." src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/card-pqv2x-light.svg" width="49.2%"></picture></a>
   <a href="https://github.com/DivyanshuSingh96/AiMi-Anime-RAG-System"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/card-aimi-dark.svg"><img alt="AiMi: semantic anime search and recommendations answering in under 3 ms on a CPU." src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/card-aimi-light.svg" width="49.2%"></picture></a>
 </p>
 
