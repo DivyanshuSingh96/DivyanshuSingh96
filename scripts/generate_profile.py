@@ -449,7 +449,31 @@ def render_machyon(theme: dict[str, Any], fonts: FontManager, gh: dict[str, Any]
     stars = gh["repos"].get("machyon", {}).get("stars", 0)
     chamber = t["tints"][0]
 
-    # Stylised Opabinia regalis mascot (Opa) adapted cleanly to active palette
+    fallback_opa_svg = f"""
+    <g transform="translate(698, 104)">
+      <ellipse cx="0" cy="48" rx="68" ry="12" fill="{t['band1']}" opacity="0.55"/>
+      <path d="M -52,8 C -34,-24 22,-28 54,-8 C 68,2 68,22 48,26 C 18,32 -32,26 -52,8 Z"
+            fill="{t['accent']}" stroke="{t['ink']}" stroke-width="2.2"/>
+      <path d="M -20,-12 Q -16,8 -20,24 M 2,-16 Q 6,8 2,26 M 24,-14 Q 28,8 24,25"
+            fill="none" stroke="{t['paper']}" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+      <path d="M 52,2 C 74,-12 86,-2 76,12 C 86,20 72,30 50,18 Z"
+            fill="{t['band1']}" stroke="{t['ink']}" stroke-width="2"/>
+      <path d="M -48,12 C -68,14 -82,4 -88,-6" fill="none" stroke="{t['ink']}" stroke-width="3.2" stroke-linecap="round"/>
+      <path d="M -88,-6 L -95,-11 M -88,-6 L -95,-1" stroke="{t['ink']}" stroke-width="2.2" stroke-linecap="round"/>
+      <g stroke="{t['ink']}" stroke-width="1.6">
+        <line x1="-38" y1="-10" x2="-46" y2="-28"/><circle cx="-46" cy="-30" r="4.2" fill="{t['paper']}"/>
+        <line x1="-30" y1="-14" x2="-34" y2="-34"/><circle cx="-34" cy="-36" r="4.5" fill="{t['paper']}"/>
+        <line x1="-22" y1="-16" x2="-22" y2="-36"/><circle cx="-22" cy="-38" r="4.2" fill="{t['paper']}"/>
+        <line x1="-14" y1="-16" x2="-10" y2="-34"/><circle cx="-10" cy="-36" r="4.5" fill="{t['paper']}"/>
+        <line x1="-6"  y1="-14" x2="2"   y2="-28"/><circle cx="2"   cy="-30" r="4.2" fill="{t['paper']}"/>
+      </g>
+      <circle cx="-46" cy="-30" r="1.8" fill="{t['ink']}"/>
+      <circle cx="-34" cy="-36" r="1.8" fill="{t['ink']}"/>
+      <circle cx="-22" cy="-38" r="1.8" fill="{t['ink']}"/>
+      <circle cx="-10" cy="-36" r="1.8" fill="{t['ink']}"/>
+      <circle cx="2"   cy="-30" r="1.8" fill="{t['ink']}"/>
+    </g>
+    """
     opa_svg = load_opa_artwork(t["is_dark"], fallback_opa_svg)
 
     body = f"""
@@ -761,7 +785,7 @@ def main() -> None:
         for filename, svg in cards.items():
             (OUTPUT_DIR / filename).write_text(svg, encoding="utf-8")
 
-    print(f"Generated 16 SVGs for pair: {pair_label}")
+    print(f"Generated 24 SVGs for pair: {pair_label}")
 
 
 if __name__ == "__main__":
