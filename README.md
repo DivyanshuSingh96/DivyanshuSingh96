@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/divyanshu-singh-pythonista"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-linkedin-dark.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-linkedin-light.svg" width="196"></picture></a>
-  <a href="mailto:divyanshu.singh144400@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-email-dark.svg"><img alt="Email" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-email-light.svg" width="196"></picture></a>
   <a href="https://divyanshusingh96.github.io/machyon/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-docs-dark.svg"><img alt="Machyon Docs" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-docs-light.svg" width="196"></picture></a>
   <a href="https://divyanshusingh96.github.io/machyon/project/meet-opa/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-opa-dark.svg"><img alt="Meet Opa" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-opa-light.svg" width="196"></picture></a>
 </p>
