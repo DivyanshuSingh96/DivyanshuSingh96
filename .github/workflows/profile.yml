@@ -1,6 +1,13 @@
 name: Build Profile Monograph
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "assets/**"
+      - "fonts/**"
+      - ".github/workflows/profile.yml"
   schedule:
     - cron: "30 1 * * *"
   workflow_dispatch:
