@@ -405,7 +405,7 @@ def render_hero(theme: dict[str, Any], fonts: FontManager, gh: dict[str, Any]) -
     I engineer systems that must be <tspan class="serif" font-style="italic" font-weight="500" fill="{t['highlight']}">secure and fast</tspan> at once:
   </text>
   <text x="38" y="160" class="sans" font-size="14.5" font-weight="400" fill="{t['muted']}">
-    post-quantum V2X protocols, CPU search, and async Python.
+    CPU search, and async Python.
   </text>
 
   {pills_svg}
@@ -418,8 +418,8 @@ def render_hero(theme: dict[str, Any], fonts: FontManager, gh: dict[str, Any]) -
     corpus = (
         "RESEARCH ENGINEER / SECURITY & REAL-TIME SYSTEMS Divyanshu Singh "
         "I engineer systems that must be secure and fast at the same time: "
-        "post-quantum vehicular protocols, CPU retrieval, and high-throughput Python. "
-        "PQ-V2X Protocol Under 3 ms CPU Search 263k+ Image Pipeline "
+        "CPU retrieval, and high-throughput Python. "
+        "Under 3 ms CPU Search 263k+ Image Pipeline "
         f"LATTICE 24-DAY COMMIT SIGNAL DELHI, IN {t['name'].upper()}"
     )
     return wrap_svg(840, 260, theme, fonts, corpus, body)
