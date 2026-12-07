@@ -10,7 +10,7 @@
   <a href="https://divyanshusingh96.github.io/machyon/project/meet-opa/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-opa-dark.svg"><img alt="Meet Opa" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/pill-opa-light.svg" width="196"></picture></a>
 </p>
 
-<a href="https://github.com/DivyanshuSingh96/machyon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/machyon-dark.svg?v=2"><img alt="Machyon: async Python image downloader built for 263,859 images with zero drops. pip install machyon" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/machyon-light.svg?v=2" width="100%"></picture></a>
+<a href="https://github.com/DivyanshuSingh96/machyon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/machyon-dark.svg?v=2"><img alt="Machyon: async Python image downloader built for 263,859 images with zero drops. pip install machyon" src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/machyon-light.svg?v=4" width="100%"></picture></a>
 
 <p align="center">
   <a href="https://linkedin.com/in/divyanshu-singh-pythonista"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/card-pqv2x-dark.svg"><img alt="Post-Quantum V2X: real-time vehicular cryptographic protocol for connected transport." src="https://raw.githubusercontent.com/DivyanshuSingh96/DivyanshuSingh96/output/card-pqv2x-light.svg" width="49.2%"></picture></a>
